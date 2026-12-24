@@ -6,6 +6,7 @@ interface ProjectCardProps {
   image: string;
   demoUrl?: string;
   sourceUrl?: string;
+  sourceLabel?: string;
   children: React.ReactNode;
 }
 
@@ -14,6 +15,7 @@ export default function ProjectCard({
   image,
   demoUrl,
   sourceUrl,
+  sourceLabel = "Código fonte",
   children,
 }: ProjectCardProps) {
   return (
@@ -52,7 +54,7 @@ export default function ProjectCard({
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 rounded-full border border-white/15 px-5 py-2.5 text-sm font-semibold text-white transition hover:border-white/30 hover:bg-white/5"
               >
-                <FiGithub /> Código fonte
+                <FiGithub /> {sourceLabel}
               </a>
             )}
           </div>

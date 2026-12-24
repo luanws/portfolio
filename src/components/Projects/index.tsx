@@ -2,6 +2,7 @@ import SectionTitle from "../SectionTitle";
 import AmplifierCircuits from "./components/AmplifierCircuits";
 import Flickball from "./components/Flickball";
 import Guestlink from "./components/Guestlink";
+import InfiniteSpell from "./components/InfiniteSpell";
 import LudumProBono from "./components/LudumProBono";
 import NewsDelivery from "./components/NewsDelivery";
 import Soundbot from "./components/Soundbot";
@@ -21,10 +22,11 @@ export default function Projects() {
         <div className="grid gap-8 md:grid-cols-2">
           <WhatsappBotManager />
           <Guestlink />
-          <Flickball />
+          <InfiniteSpell />
           <TCC />
           <NewsDelivery />
           <SupermercadoOnline />
+          <Flickball />
           <Soundbot />
           <LudumProBono />
           <AmplifierCircuits />

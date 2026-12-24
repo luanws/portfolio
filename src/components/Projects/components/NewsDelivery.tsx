@@ -5,6 +5,7 @@ export default function NewsDelivery() {
     <ProjectCard
       title="News delivery"
       image="/assets/projects/news-delivery.png"
+      stack={["TypeScript", "React Native", "Expo", "Express.js", "PostgreSQL"]}
     >
       O News Delivery é um aplicativo móvel para gerenciamento de entregas
       de jornais, que permite automatizar o controle das entregas,

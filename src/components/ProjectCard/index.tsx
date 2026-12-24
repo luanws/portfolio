@@ -7,6 +7,7 @@ interface ProjectCardProps {
   demoUrl?: string;
   sourceUrl?: string;
   sourceLabel?: string;
+  stack: string[];
   children: React.ReactNode;
 }
 
@@ -16,6 +17,7 @@ export default function ProjectCard({
   demoUrl,
   sourceUrl,
   sourceLabel = "Código fonte",
+  stack,
   children,
 }: ProjectCardProps) {
   return (
@@ -34,6 +36,17 @@ export default function ProjectCard({
       <div className="flex flex-1 flex-col p-6 sm:p-8">
         <h3 className="font-display text-2xl font-bold text-white">{title}</h3>
         <p className="mt-3 flex-1 leading-relaxed text-zinc-400">{children}</p>
+
+        <ul className="mt-6 flex flex-wrap gap-2">
+          {stack.map((tech) => (
+            <li
+              key={tech}
+              className="rounded-full border border-blue-500/20 bg-blue-500/10 px-3 py-1 text-xs font-medium text-blue-300"
+            >
+              {tech}
+            </li>
+          ))}
+        </ul>
 
         {(demoUrl || sourceUrl) && (
           <div className="mt-6 flex flex-wrap gap-3">

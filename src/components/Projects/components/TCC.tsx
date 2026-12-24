@@ -7,6 +7,7 @@ export default function TCC() {
       image="/assets/projects/tcc.png"
       demoUrl="https://www.youtube.com/watch?v=fukCSafNtTA"
       sourceUrl="https://github.com/luanws/TCC"
+      stack={["Python", "TensorFlow", "Keras", "OpenCV", "React Native", "Arduino"]}
     >
       Este é o meu trabalho de conclusão de curso de Engenharia Elétrica
       desenvolvido na Universidade Federal de Santa Maria. O projeto

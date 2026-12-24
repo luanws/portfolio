@@ -8,6 +8,7 @@ export default function InfiniteSpell() {
       demoUrl="https://luanws.github.io/infinite-spell/"
       sourceUrl="https://github.com/luanws/infinite-spell-showcase"
       sourceLabel="Ver detalhes"
+      stack={["Godot", "GDScript", "C++", "WebRTC", "Supabase", "PostgreSQL"]}
     >
       Jogo de puzzle em labirintos, em desenvolvimento, com demo no
       navegador. Um solver nativo em C++ resolve as fases por busca em

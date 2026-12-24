@@ -7,6 +7,7 @@ export default function LudumProBono() {
       image="/assets/projects/ludum-pro-bono.gif"
       demoUrl="https://lumac-ufsm.github.io/ludum-pro-bono-frontend/games/index.html"
       sourceUrl="https://github.com/ludum-pro-bono/ludum-pro-bono-games"
+      stack={["Unity", "C#", "Python", "JavaScript", "Firebase"]}
     >
       Este projeto apresenta a construção de jogos com foco na
       aprendizagem de lógica e algoritmos. Cada jogo desenvolvido abrange

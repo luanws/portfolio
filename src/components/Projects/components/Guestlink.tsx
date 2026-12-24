@@ -7,6 +7,7 @@ export default function Guestlink() {
       image="/assets/projects/guestlink.png"
       demoUrl="https://guestlink.vercel.app/"
       sourceUrl="https://github.com/luanws/guestlink"
+      stack={["TypeScript", "Next.js", "React Native", "Expo", "Firebase", "Tailwind"]}
     >
       O aplicativo Guestlink oferece uma solução completa para a gestão de
       convites de eventos. Com ele, é possível criar convites

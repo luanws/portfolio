@@ -6,6 +6,7 @@ export default function Simplifica() {
       title="sua.ia Simplifica"
       image="/assets/projects/simplifica.webp"
       demoUrl="https://suaia.net/pt/simplifica"
+      stack={["TypeScript", "Next.js", "Node.js", "Fastify", "Prisma", "PostgreSQL", "Go", "Rust", "Docker"]}
     >
       Plataforma de atendimento com Inteligência Artificial da sua.ia, minha
       empresa, desenvolvida em equipe. Reúne WhatsApp, Instagram e Facebook em

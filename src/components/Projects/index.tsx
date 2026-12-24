@@ -1,13 +1,10 @@
 import SectionTitle from "../SectionTitle";
-import AmplifierCircuits from "./components/AmplifierCircuits";
 import Flickball from "./components/Flickball";
 import Guestlink from "./components/Guestlink";
 import InfiniteSpell from "./components/InfiniteSpell";
 import LudumProBono from "./components/LudumProBono";
 import NewsDelivery from "./components/NewsDelivery";
 import Simplifica from "./components/Simplifica";
-import Soundbot from "./components/Soundbot";
-import SupermercadoOnline from "./components/SupermercadoOnline";
 import TCC from "./components/TCC";
 
 export default function Projects() {
@@ -25,11 +22,8 @@ export default function Projects() {
           <InfiniteSpell />
           <TCC />
           <NewsDelivery />
-          <SupermercadoOnline />
           <Flickball />
-          <Soundbot />
           <LudumProBono />
-          <AmplifierCircuits />
         </div>
       </div>
     </section>

@@ -1,5 +1,6 @@
 import SectionTitle from "../SectionTitle";
 import AmplifierCircuits from "./components/AmplifierCircuits";
+import Flickball from "./components/Flickball";
 import Guestlink from "./components/Guestlink";
 import LudumProBono from "./components/LudumProBono";
 import NewsDelivery from "./components/NewsDelivery";
@@ -18,6 +19,7 @@ export default function Projects() {
           description="Uma seleção de trabalhos pessoais, acadêmicos e profissionais."
         />
         <div className="grid gap-8 md:grid-cols-2">
+          <Flickball />
           <WhatsappBotManager />
           <Guestlink />
           <TCC />

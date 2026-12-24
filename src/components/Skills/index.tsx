@@ -50,7 +50,7 @@ import {
   SiTensorflow,
   SiTypescript,
 } from "react-icons/si";
-import { TbApi, TbChartBar, TbTable, TbTestPipe } from "react-icons/tb";
+import { TbApi, TbBroadcast, TbChartBar, TbLock, TbTable, TbTestPipe, TbWebhook } from "react-icons/tb";
 import SectionTitle from "../SectionTitle";
 import { SkillSection } from "./components/SkillSection";
 import { Skill } from "./types/skill";
@@ -72,9 +72,11 @@ const backend: Skill[] = [
   { name: "Fastify", icon: SiFastify },
   { name: "Express.js", icon: SiExpress },
   { name: "Flask", icon: SiFlask },
+  { name: "REST APIs", icon: TbApi },
   { name: "GraphQL", icon: SiGraphql },
   { name: "gRPC", icon: TbApi },
   { name: "Keycloak", icon: SiKeycloak },
+  { name: "OAuth2", icon: TbLock },
 ];
 
 const frontend: Skill[] = [
@@ -101,12 +103,16 @@ const data: Skill[] = [
   { name: "Flyway", icon: SiFlyway },
   { name: "Liquibase", icon: SiLiquibase },
   { name: "AWS SQS/SNS", icon: SiAmazonsqs },
+  { name: "Webhooks", icon: TbWebhook },
+  { name: "SSE", icon: TbBroadcast },
   { name: "Firestore", icon: SiFirebase },
 ];
 
 const cloud: Skill[] = [
   { name: "AWS", icon: SiAmazonwebservices },
+  { name: "AWS Transcribe", icon: SiAmazonwebservices },
   { name: "Docker", icon: SiDocker },
+  { name: "Docker Compose", icon: SiDocker },
   { name: "GCP", icon: SiGooglecloud },
   { name: "Git", icon: SiGit },
   { name: "GitHub Actions", icon: SiGithubactions },
@@ -119,6 +125,7 @@ const testing: Skill[] = [
   { name: "JUnit 5", icon: SiJunit5 },
   { name: "Mockito", icon: TbTestPipe },
   { name: "Testcontainers", icon: SiDocker },
+  { name: "WireMock", icon: TbTestPipe },
   { name: "Cypress", icon: SiCypress },
   { name: "Jest", icon: SiJest },
 ];

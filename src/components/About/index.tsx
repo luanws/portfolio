@@ -3,9 +3,9 @@ import { FiFileText } from "react-icons/fi";
 import SectionTitle from "../SectionTitle";
 
 const stats = [
-  { value: "~8 anos", label: "de experiência em produção" },
+  { value: "8 anos", label: "de experiência em produção" },
   { value: "Full stack", label: "backend, web e mobile" },
-  { value: "UFSM", label: "Eng. Elétrica e mestrado" },
+  { value: "UFSM", label: "graduação e mestrado" },
 ];
 
 export default function About() {
@@ -28,7 +28,7 @@ export default function About() {
 
           <div>
             <p className="text-lg leading-relaxed text-zinc-300">
-              Sou engenheiro de software full stack, com cerca de 8 anos projetando, construindo e
+              Sou engenheiro de software full stack, com 8 anos de experiência projetando, construindo e
               operando sistemas em produção. Atuo principalmente em backend distribuído (Java, Spring
               Boot, microsserviços, mensageria, cache) e frontend web (TypeScript, React, Next.js),
               com experiência complementar em mobile e IA aplicada.
@@ -36,8 +36,9 @@ export default function About() {
             <p className="mt-4 text-lg leading-relaxed text-zinc-400">
               Investigo gargalos até a causa raiz, tomo decisões de arquitetura orientadas a
               métricas e crio ferramentas internas que reduzem o custo de desenvolvimento. Sou
-              referência técnica do time na resolução de problemas complexos. Engenheiro
-              Eletricista pela UFSM, hoje no mestrado com pesquisa aplicada em visão computacional.
+              referência técnica do time na resolução de problemas complexos e no desenho de
+              soluções. Engenheiro Eletricista e Mestre em Engenharia Elétrica pela UFSM, com
+              pesquisa aplicada em visão computacional.
             </p>
 
             <dl className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3">

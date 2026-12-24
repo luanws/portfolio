@@ -24,8 +24,11 @@ const jobs: Job[] = [
       "Projetei uma arquitetura de mensageria assíncrona orientada a eventos (SQS/SNS, Webhooks, SSE) que desacopla os microsserviços.",
       "Reduzi a reprodução de bugs complexos de ~2h para ~5 min com uma ferramenta interna que grava, edita e reexecuta requisições à API.",
       "Atuo como referência técnica do time em bugs complexos, desenho de funcionalidades e code review.",
+      "Viabilizei o teste seguro de alterações antes da publicação ao integrar a plataforma a um versionamento por branches inspirado no Git.",
+      "Projetei componentes reutilizáveis de tabelas editáveis e gráficos interativos para uma plataforma low-code interna.",
+      "Projetei uma API de internacionalização que centraliza o conteúdo multilíngue e desenvolvi um serviço de exportação de relatórios em PDF.",
     ],
-    stack: ["Java", "Spring Boot", "MongoDB", "PostgreSQL", "Redis", "AWS", "Next.js", "React", "TypeScript"],
+    stack: ["Java", "Spring Boot", "MongoDB", "PostgreSQL", "Redis", "AWS", "Next.js", "React", "TypeScript", "Tailwind"],
   },
   {
     role: "Engenheiro de Software e Pesquisador",
@@ -60,9 +63,50 @@ const jobs: Job[] = [
     highlights: [
       "Guia telefônico multiplataforma com backend único servindo clientes web, mobile e desktop.",
       "App de rastreamento em tempo real de entregadores de jornais, que avisa o cliente quando a entrega está próxima.",
-      "Plataforma de cadastro e busca do mercado de mídia, com autenticação e busca com filtros.",
+      "Plataforma de busca unificada que centraliza o cadastro do mercado de mídia (anunciantes, agências e veículos).",
     ],
     stack: ["Python", "Flask", "TypeScript", "React", "React Native", "Next.js", "PostgreSQL", "Docker"],
+  },
+  {
+    role: "Desenvolvedor de Software e Pesquisador",
+    company: "LUMAC",
+    period: "Out 2021 – Ago 2022",
+    highlights: [
+      "Implementei e integrei à plataforma web Smart UFSM a filtragem colaborativa, que recomenda recursos educacionais com base nos interesses de usuários semelhantes.",
+      "Contribuí para a curadoria de uma base de 437 recursos educacionais e para a avaliação do recomendador com diferentes perfis de interesse.",
+    ],
+    stack: ["Python", "Flask", "PostgreSQL", "TypeScript", "Angular"],
+  },
+  {
+    role: "Desenvolvedor de Jogos",
+    company: "LUMAC",
+    period: "Mai 2019 – Set 2021",
+    highlights: [
+      "Desenvolvi jogos educativos de lógica e algoritmos para o arcade Ludum Pro Bono, otimizados para o hardware reaproveitado de máquinas caça-níqueis.",
+    ],
+    stack: ["Unity", "C#", "Python", "JavaScript", "Firebase"],
+  },
+  {
+    role: "Desenvolvedor de Software",
+    company: "LUMAC",
+    period: "Nov 2020 – Abr 2021",
+    highlights: [
+      "Atuei no desenvolvimento de uma plataforma web que avalia a conformidade com normas de segurança ocupacional em unidades de armazenamento de grãos, da interface à modelagem de dados.",
+    ],
+    stack: ["Angular", "TypeScript", "Python", "Flask", "SQLAlchemy", "PostgreSQL"],
+  },
+];
+
+const education = [
+  {
+    degree: "Mestrado em Engenharia Elétrica",
+    period: "2024 – 2026",
+    description:
+      "Pesquisa em detecção automatizada de falhas em linhas de transmissão com drones e Inteligência Artificial.",
+  },
+  {
+    degree: "Bacharelado em Engenharia Elétrica",
+    period: "2017 – 2023",
   },
 ];
 
@@ -114,6 +158,23 @@ export default function Experience() {
             </li>
           ))}
         </ol>
+
+        <h3 className="mb-6 mt-16 font-display text-2xl font-bold text-white">Formação</h3>
+        <ul className="grid gap-6 md:grid-cols-2">
+          {education.map((item) => (
+            <li
+              key={item.degree}
+              className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8"
+            >
+              <span className="text-sm text-zinc-500">{item.period}</span>
+              <h4 className="mt-1 font-display text-lg font-bold text-white">{item.degree}</h4>
+              <p className="mt-1 text-zinc-300">Universidade Federal de Santa Maria</p>
+              {item.description && (
+                <p className="mt-3 leading-relaxed text-zinc-400">{item.description}</p>
+              )}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );

@@ -19,9 +19,9 @@ export default function Projects() {
           description="Uma seleção de trabalhos pessoais, acadêmicos e profissionais."
         />
         <div className="grid gap-8 md:grid-cols-2">
-          <Flickball />
           <WhatsappBotManager />
           <Guestlink />
+          <Flickball />
           <TCC />
           <NewsDelivery />
           <SupermercadoOnline />

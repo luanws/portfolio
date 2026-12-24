@@ -18,8 +18,8 @@ export default function Projects() {
         />
         <div className="grid gap-8 md:grid-cols-2">
           <Simplifica />
-          <Guestlink />
           <InfiniteSpell />
+          <Guestlink />
           <TCC />
           <NewsDelivery />
           <Flickball />

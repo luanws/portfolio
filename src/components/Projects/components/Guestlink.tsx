@@ -9,11 +9,11 @@ export default function Guestlink() {
       sourceUrl="https://github.com/luanws/guestlink"
       stack={["TypeScript", "Next.js", "React Native", "Expo", "Firebase", "Tailwind"]}
     >
-      O aplicativo Guestlink oferece uma solução completa para a gestão de
-      convites de eventos. Com ele, é possível criar convites
-      personalizados, compartilhar um link exclusivo com os convidados e
-      controlar a lista de convidados de forma eficiente. Organizar
-      eventos torna-se uma tarefa mais fácil ao utilizar o Guestlink.
+      App para criar convites de eventos e acompanhar as confirmações. O
+      organizador monta o convite no celular e envia um link, e o convidado
+      confirma a presença pelo navegador, sem instalar nada nem criar conta.
+      Cada link é um token assinado que identifica o convite e o limite de
+      acompanhantes. O app está publicado na Google Play.
     </ProjectCard>
   );
 }
